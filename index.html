@@ -4,12 +4,14 @@
     <meta charset="UTF-8">
     <title>TPI115-MR19082</title>
 </head>
-<body>
-    <h1>Guia 31 de TPI115 - MR19082</h1>
-    <p>Michael Brando Meléndez Romero GL04</p>
+<body style="font-family: Arial; margin: 20px; line-height: 1.6;">
 
+    <h1 style="text-align:center;">Guía 31 de TPI115 - MR19082</h1>
+    <p style="text-align:center; font-weight: bold;">Michael Brando Meléndez Romero GL04</p>
+    <hr>
+
+    <h2>Archivos XML</h2>
     <ul>
-        <p>Archivos XML</p>
         <li><a href="mr19082-ejemplo1.xml">Ejemplo 1 de Xml</a></li>
         <li><a href="mr19082-ejercicio1a.xml">Ejercicio 1a</a></li>
         <li><a href="mr19082-ejercicio1b.xml">Ejercicio 1b</a></li>
@@ -18,8 +20,8 @@
         <li><a href="mr19082-ejercicio2b.xml">Ejercicio 2b</a></li>
     </ul>
 
+    <h2>Archivos JSON</h2>
     <ul>
-    <p>Archivos JSON</p>
         <li><a href="mr19082-ejemplo1.json">Ejemplo 1</a></li>
         <li><a href="mr19082-ejercicio1a.json">Ejercicio 1a</a></li>
         <li><a href="mr19082-ejercicio1b.json">Ejercicio 1b</a></li>
@@ -28,5 +30,31 @@
         <li><a href="mr19082-ejercicio2b.json">Ejercicio 2b</a></li>
     </ul>
 
+    <hr>
+    <h2>Preguntas y Respuestas</h2>
+
+    <ol>
+        <li>
+            <strong>¿A partir del ejemplo 1 y ejercicios desarrollados hasta el momento qué puede concluir?</strong>
+            <p>Que es posible crear una variedad bastante amplia de etiquetas y atributos personalizados. Observo que al abrirlos en el navegador agrega una nota diciendo que no hay ningún archivo de estilos asociado. En este caso el  standalone="yes" no es necesario porque no usamos DTD externos.</p>
+        </li>
+
+        <li>
+            <strong>¿A partir del ejemplo 2 y ejercicios desarrollados hasta el momento qué puede concluir?</strong>
+            <p>He observado que se deben cumplir ciertas reglas tal como había leído al inicio de la guía. No puede haber espacio entre el nombre de atributos y debo usar minúsculas y su valor entre comillas. Me ha parecido muy interesante lo organizada que se ve la información en el documento, pues puedo poner atributos a la etiqueta <code>pais</code> que son más adecuados en lugar de ponerlos a cada departamento.</p>
+        </li>
+
+        <li>
+            <strong>¿A partir de los ejercicios desarrollados en esta sección II.3 qué puede concluir?</strong>
+            <p>Aprendí a convertir un documento XML a formato JSON, y se hace un proceso sencillo utilizando la herramienta proporcionada xmlviewer y la consola JavaScript del navegador.</p>
+        </li>
+
+        <li>
+            <strong>¿A partir de ejemplo/ejercicios CSS desarrollados, qué puede concluir?</strong>
+            <p>Pude diferenciar entre un atributo y un elemento en XML, normalmente los atributos no se muestran, solo los elementos. Respecto a CSS3, mediante selectores y reglas de estilo pude incluir el atributo <code>nombre</code> de la etiqueta <code>pais</code> en el ejercicio 2b. Esto es posible usando los pseudo-elementos <code>::before</code> o <code>::after</code> junto con la función <code>attr()</code> para mostrar atributos.</p>
+        </li>
+    </ol>
+
 </body>
 </html>
+

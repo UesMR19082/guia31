@@ -1,0 +1,39 @@
+{
+    "@attributes": {
+        "nombre": "El Salvador",
+        "moneda": "Dolar",
+        "codigo_telefonico": "503",
+        "idioma": "español",
+        "area_territorial": "21,041 km²",
+        "poblacion": "6.338 millones"
+    },
+    "departamento": [
+        {
+            "@attributes": {
+                "id": "1",
+                "nombre": "San Salvador"
+            },
+            "cabecera": "San Salvador",
+            "habitantes": "1,700,000",
+            "altura": "545 MSNM"
+        },
+        {
+            "@attributes": {
+                "id": "2",
+                "nombre": "La Libertad"
+            },
+            "cabecera": "Santa Tecla",
+            "habitantes": "765,879",
+            "altura": "507 MSNM"
+        },
+        {
+            "@attributes": {
+                "id": "3",
+                "nombre": "Usulután"
+            },
+            "cabecera": "Usulután",
+            "habitantes": "366,040",
+            "altura": "90 MSNM"
+        }
+    ]
+}

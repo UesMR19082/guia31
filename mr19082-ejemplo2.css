@@ -1,0 +1,31 @@
+/* mr19082-ejemplo2.css */
+pais {
+  display: block;
+  background: #f0f8ff;
+  padding: 15px;
+  border: 2px solid #4682b4;
+  font-family: Arial, sans-serif;
+}
+
+departamento {
+  display: block;
+  background: #ffffff;
+  margin: 10px 0;
+  padding: 10px;
+  border-left: 5px solid #4682b4;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
+
+cabecera {
+  display: block;
+  font-weight: bold;
+  color: #2e8b57;
+  font-size: 1.2em;
+}
+
+habitantes, altura {
+  display: block;
+  margin-left: 15px;
+  color: #333333;
+  font-size: 0.95em;
+}

@@ -1,0 +1,36 @@
+/* mr19082-ejercicio1b.css */
+fichero {
+  display: block;
+  background: #fdfdfd;
+  padding: 20px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+ficha {
+  display: block;
+  background: #ffffff;
+  border: 1px solid #bbb;
+  margin: 12px 0;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+nombre {
+  display: inline-block;
+  font-weight: bold;
+  color: #0066cc;
+  margin-right: 6px;
+}
+
+apellido {
+  display: inline-block;
+  font-style: italic;
+  color: #cc3300;
+}
+
+direccion, telefono, email, urlweb, dui, isss, afp {
+  display: block;
+  margin-top: 5px;
+  color: #444;
+  font-size: 0.9em;
+}

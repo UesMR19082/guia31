@@ -1,0 +1,36 @@
+/* mr19082-ejercicio2a.css */
+pais {
+  display: block;
+  background: #fefefe;
+  border: 2px solid #444;
+  padding: 20px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+departamento {
+  display: block;
+  background: #f9f9f9;
+  margin: 12px 0;
+  padding: 12px;
+  border-left: 6px solid #444;
+}
+
+cabecera {
+  display: block;
+  font-size: 1.1em;
+  color: #006400;
+  font-weight: bold;
+}
+
+habitantes {
+  display: block;
+  margin-left: 15px;
+  color: #444;
+}
+
+altura {
+  display: block;
+  margin-left: 15px;
+  color: #666;
+  font-style: italic;
+}

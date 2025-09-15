@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="mr19082-ejercicio2b.css"?>
+<!-- ejercicio2b.xml  MR19082-->
+<pais nombre="El Salvador" moneda="Dolar"  codigo_telefonico="503" 
+idioma="español" area_territorial="21,041 km²"  poblacion="6.338 millones">
+<departamento id="1" nombre="San Salvador">
+<cabecera>San Salvador</cabecera>
+<habitantes>1,700,000</habitantes>
+<altura>545 MSNM</altura>
+</departamento>
+
+<departamento id="2" nombre="La Libertad">
+<cabecera>Santa Tecla</cabecera>
+<habitantes>765,879</habitantes>
+<altura>507 MSNM</altura>
+</departamento>
+
+<departamento id="3" nombre="Usulután">
+    <cabecera>Usulután</cabecera>
+    <habitantes>366,040</habitantes>
+    <altura>90 MSNM</altura>
+</departamento>
+
+
+</pais>

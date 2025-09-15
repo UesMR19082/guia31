@@ -1,0 +1,36 @@
+/* mr19082-ejercicio1a.css */
+fichero {
+  display: block;
+  background: #fafafa;
+  padding: 20px;
+  font-family: Verdana, sans-serif;
+}
+
+ficha {
+  display: block;
+  background: #ffffff;
+  border: 1px solid #ccc;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+nombre {
+  display: inline-block;
+  font-weight: bold;
+  color: #1e90ff;
+  margin-right: 5px;
+}
+
+apellido {
+  display: inline-block;
+  font-style: italic;
+  color: #ff4500;
+}
+
+direccion, telefono, email, urlweb {
+  display: block;
+  margin-top: 4px;
+  color: #333;
+  font-size: 0.9em;
+}

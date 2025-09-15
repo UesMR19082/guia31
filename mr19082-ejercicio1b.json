@@ -1,0 +1,40 @@
+{
+    "ficha": [
+        {
+            "@attributes": {
+                "id": "1",
+                "fechaingreso": "1/11/2012"
+            },
+            "nombre": "Antonio",
+            "apellido": "Barbero",
+            "direccion": "Calle de Los Andes, 45"
+        },
+        {
+            "@attributes": {
+                "id": "2",
+                "fechaingreso": "1/11/2019"
+            },
+            "nombre": "Michael",
+            "apellido": "Melendez",
+            "direccion": "Avenida Quezaltepec",
+            "telefono": "70948860",
+            "email": "mr19082@ues.edu.sv",
+            "urlweb": "http://xml.mr19082.tpi/"
+        },
+        {
+            "@attributes": {
+                "id": "3",
+                "fechaingreso": "14/09/2025"
+            },
+            "nombre": "Michael",
+            "apellido": "Melendez",
+            "direccion": "Avenida Quezaltepec",
+            "telefono": "70948860",
+            "email": "mr19082@ues.edu.sv",
+            "urlweb": "http://xml.mr19082.tpi/",
+            "dui": "06286233-7",
+            "isss": "25913257",
+            "afp": "22677777"
+        }
+    ]
+}
